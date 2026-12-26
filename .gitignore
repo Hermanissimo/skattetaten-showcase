@@ -1,0 +1,16 @@
+target/
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.env
+.env.*
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.docs/
