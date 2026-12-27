@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: mini-tenor-api
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/minitenor}
+    username: ${SPRING_DATASOURCE_USERNAME:minitenor}
+    password: ${SPRING_DATASOURCE_PASSWORD:minitenor}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+server:
+  port: ${PORT:8080}
+
+minitenor:
+  oppstart:
+    seed-aktivert: true
+    antall-personer: 150
+    froeverdi: 42
+  anonymisering:
+    hemmelig-noekkel: ${MINITENOR_ANONYMIZER_SECRET:lokal-utvikling-hemmelig-noekkel-32-tegn}
+    noekkel-versjon: v1
+  generering:
+    maks-personer-i-db: 1000
