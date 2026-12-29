@@ -1,0 +1,5 @@
+minitenor:
+  nedstroems:
+    folkeregister-url: ${MINITENOR_FOLKEREGISTER_URL:http://localhost:8080/internt/demo-domener}
+    enhetsregister-url: ${MINITENOR_ENHETSREGISTER_URL:http://localhost:8080/internt/demo-domener}
+    skatteberegning-url: ${MINITENOR_SKATTEBEREGNING_URL:http://localhost:8080/internt/demo-domener}
