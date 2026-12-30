@@ -1,6 +1,12 @@
 spring:
   application:
     name: mini-tenor-api
+  ai:
+    mcp:
+      server:
+        name: mini-tenor-mcp
+        version: 1.0.0
+        protocol: STATELESS
   datasource:
     url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/minitenor}
     username: ${SPRING_DATASOURCE_USERNAME:minitenor}
